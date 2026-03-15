@@ -92,7 +92,7 @@ Format utilisé :
 
 Téléchargez la dernière version dans la section Releases :
 
-👉 https://github.com/TON_REPO/releases
+👉 [https://github.com/TON_REPO/releases](https://github.com/clarissmedia/wowtcgpro/releases/)
 
 Puis lancez :
 
